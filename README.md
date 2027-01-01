@@ -3,7 +3,7 @@
 这是一个专门为《物语系列》粉丝制作的交互式答题网站。
 
 ## 🔗 快速进入
-**[在线答题 · 物语系列知识水平检定](https://shoubuxiao45-lab.github.io/Monogatari-Series-Trivia/)**
+**[在线答题 · 物语系列知识水平检定](https://mingqian-lab.github.io/Monogatari-Series-Trivia/)**
 
 > **剧透提醒**　题目和答案涉及《物语系列》剧情。
 
